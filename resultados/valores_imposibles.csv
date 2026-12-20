@@ -1,0 +1,11 @@
+cliente_id,variable,valor_encontrado,rango_válido,diagnóstico
+C0236,ticket_promedio_usd,3130.0,5 a 500,punto decimal perdido
+C0530,ticket_promedio_usd,5917.0,5 a 500,punto decimal perdido
+C0577,ticket_promedio_usd,6044.0,5 a 500,punto decimal perdido
+C0049,dias_desde_ultima_compra,9999.0,1 a 365,código centinela de dato faltante
+C0583,dias_desde_ultima_compra,9999.0,1 a 365,código centinela de dato faltante
+C0127,porcentaje_compras_con_descuento,32.8,0.0 a 1.0,proporción guardada en escala 0-100
+C0427,porcentaje_compras_con_descuento,8.7,0.0 a 1.0,proporción guardada en escala 0-100
+C0168,horas_navegacion_semana,-14.0,0.5 a 30,signo negativo imposible
+C0518,horas_navegacion_semana,-1.0,0.5 a 30,signo negativo imposible
+C0219,tasa_abandono_carrito,34.1,0.0 a 1.0,proporción guardada en escala 0-100

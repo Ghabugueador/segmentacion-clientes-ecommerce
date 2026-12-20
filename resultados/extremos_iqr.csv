@@ -1,0 +1,10 @@
+,Q1,Q3,valla_superior,máximo_observado,n_extremos
+frecuencia_compras_mes,1.4,5.5,17.8,19.7,3
+ticket_promedio_usd,34.64,88.69,250.86,486.82,3
+dias_desde_ultima_compra,10.0,75.5,272.0,342.0,11
+num_categorias_distintas,3.0,8.0,23.0,15.0,0
+porcentaje_compras_con_descuento,0.2,0.64,1.95,0.97,0
+num_devoluciones_año,0.0,2.0,8.0,10.0,3
+horas_navegacion_semana,3.4,14.3,47.0,30.0,0
+num_reviews_escritos,1.0,10.0,37.0,46.0,3
+tasa_abandono_carrito,0.24,0.61,1.73,0.97,0
