@@ -10,6 +10,7 @@ Tarea complementaria de **Aprendizaje No Supervisado** para la asignatura **Base
 | **Estudiante** | José Gabriel Sancho Saritama (código 7372) |
 | **Docente** | Isaac Torres |
 | **Fecha** | Diciembre de 2026 |
+| **Informe** | [Informe_Tarea2_Aprendizaje_No_Supervisado_Sancho.pdf](informe/Informe_Tarea2_Aprendizaje_No_Supervisado_Sancho.pdf) (6 páginas) |
 
 ## Problema
 
@@ -43,6 +44,7 @@ así que los resultados son reproducibles.
 │   ├── clientes_ecommerce_limpio.csv         # dataset tras el EDA (el que usan los modelos)
 │   ├── clientes_segmentados.csv              # + columnas cluster, segmento y resultado de DBSCAN
 │   └── arquetipos_generacion.csv             # clave de validación (nunca entra al modelo)
+├── informe/                                  # informe de la tarea en PDF (6 páginas)
 ├── figuras/                                  # todos los gráficos en PNG
 ├── resultados/                               # tablas de métricas en CSV
 ├── requirements.txt
