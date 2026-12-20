@@ -115,4 +115,4 @@ de la varianza y K-Means solo corta por esas dos variables.
 ## Herramientas
 
 Python 3 · NumPy · pandas · SciPy · scikit-learn · matplotlib · seaborn.
-Resultados obtenidos con numpy 2.5, pandas 3.0, scipy 1.18, scikit-learn 1.9, matplotlib 3.11 y seaborn 0.13.
+Resultados obtenidos con numpy 2.5, pandas 3.0, scipy 1.18, scikit-learn 1.9, matplotlib 3.11 y seaborn 0.13. Verificado también con las versiones actuales de Google Colab (Python 3.13, numpy 2.4, pandas 2.2, scipy 1.16, scikit-learn 1.6, matplotlib 3.10): ejecuta sin errores y produce exactamente los mismos resultados.
